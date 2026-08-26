@@ -29,5 +29,5 @@
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://camo.githubusercontent.com/80bcdda4602342c05678ea0b839864adb3d20e8af07b1b8f4e371828c61e341c/68747470733a2f2f6769746875622d726561646d652d73747265616b2d73746174732e6865726f6b756170702e636f6d2f3f757365723d74686f66616126" alt="GitHub stats for thofaa" width="80%" />
+  <img src="https://streak-stats.demolab.com/?user=thofaa" alt="GitHub stats for thofaa" width="80%" />
 </p>
