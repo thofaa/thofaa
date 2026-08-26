@@ -1,13 +1,12 @@
 # <img src="./assets/profile-banner.svg" alt="Muhammad Raja Daffa banner" width="100%" />
 
 <p align="center">
-  <!-- <strong>Rza</strong><br /> -->
-  ☕ Undergraduate Data Science Student | Junior Software Developer
+  ☕ Undergraduate Data Science Student | Junior Fullstack Developer
 </p>
 
+<p align='center'><b><i>"Adaptasi atau Tertinggal"</i></b></p>
+
 <p align="center">
-  <a href="https://rzadaffa.netlify.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-1E88E5?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://www.tiktok.com/@rzadaffa_"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
   <a href="mailto:muhammadrajadaffa@gmail.com"><img src="https://img.shields.io/badge/Email-FFFFFF?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335" alt="Email" /></a>
 </p>
 
@@ -30,10 +29,6 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
-
-## Currently Building
-
-Contribute to Develop Codingin Academy Platform and internal tools with a focus on reliability and practical value.
 
 ## GitHub Statistics
 
