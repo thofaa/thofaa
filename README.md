@@ -1,14 +1,10 @@
-# <img src="./assets/profile-banner.svg" alt="Muhammad Raja Daffa banner" width="100%" />
+# <img src="./assets/github-header-banner.png" alt="Muhammad Raja Daffa banner" width="100%" />
 
 <p align="center">
-  ☕ Undergraduate Data Science Student | Junior Fullstack Developer
+  ☕ Undergraduate Data Science Student at Brawijaya University
 </p>
 
-<p align='center'><b><i>"Adaptasi atau Tertinggal"</i></b></p>
-
-<p align="center">
-  <a href="mailto:muhammadrajadaffa@gmail.com"><img src="https://img.shields.io/badge/Email-FFFFFF?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335" alt="Email" /></a>
-</p>
+<p align="center">Part of <b>Codingin-Academy</b> Team as Software Engineer</p>
 
 ## Tech Stack
 
