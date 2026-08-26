@@ -26,8 +26,6 @@
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
 
-## GitHub Statistics
+##
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=thofaa" alt="GitHub stats for thofaa" width="80%" />
-</p>
+<h1 align="center"><b><i>"Adaptasi atau Tergeser dan Terlupakan"</i></b></h1>
