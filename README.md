@@ -1,4 +1,4 @@
-# <img src="./assets/github-header-banner.png" alt="Muhammad Raja Daffa banner" width="100%" />
+<!--# <img src="./assets/github-header-banner.png" alt="Muhammad Raja Daffa banner" width="100%" />-->
 
 <p align="center">
   ☕ Undergraduate Data Science Student at Brawijaya University
