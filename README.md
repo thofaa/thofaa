@@ -25,7 +25,3 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
-
-##
-
-<h1 align="center"><b><i>"Adaptasi atau Tergeser dan Terlupakan"</i></b></h1>
