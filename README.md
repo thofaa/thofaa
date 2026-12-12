@@ -4,8 +4,6 @@
   ☕ Undergraduate Data Science Student at Brawijaya University
 </p>
 
-<p align="center">Part of <b>Codingin-Academy</b> team as Software Engineer, and now still learn in depth about <b>Data Engineer stack</b></p>
-
 ## Tech Stack
 
 <p align="center">
