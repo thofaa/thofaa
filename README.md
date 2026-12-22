@@ -4,7 +4,9 @@
   ☕ Undergraduate Data Science Student at Brawijaya University
 </p>
 
-<img src="koi/koi.gif" width="256" alt="my koi nyam nyam">
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="my koi nyam nyam">
+</p>
 
 ## The stack
 
