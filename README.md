@@ -3,6 +3,7 @@
 <p align="center">
   ☕ Undergraduate Data Science Student at Brawijaya University
 </p>
+<p align="center">Now still learn deeply about Rust Programming (parallel & async and several backend crates for API service & high throughput processing), I hope I can enjoy it</p>
 
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="my koi nyam nyam">
